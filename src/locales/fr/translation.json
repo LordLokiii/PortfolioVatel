@@ -1,0 +1,13 @@
+
+{
+    "navbar": {
+      "home": "Accueil",
+      "about": "À propos",
+      "experience": "Expériences",
+      "education": "Formation",
+      "skills": "Compétences",
+      "projects": "Projets",
+      "contact": "Contact"
+    }
+  }
+  
