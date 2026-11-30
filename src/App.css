@@ -350,13 +350,114 @@ section[id] {
   line-height: 1.8;
 }
 
+
 /* =========================
-   EDUCATION
+   EDUCATION SECTION
 ========================= */
 
 .education {
   padding: 110px 10%;
+  background: #F4F1EA;
+  color: #101820;
 }
+
+.education-heading {
+  max-width: 650px;
+  margin-bottom: 65px;
+}
+
+.education-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.education-heading h2 span {
+  color: #A18450;
+}
+
+.education-heading > p:last-child {
+  color: #6A7073;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.education-list {
+  border-top: 1px solid #D8D3C9;
+}
+
+.education-card {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 35px;
+  padding: 40px 0;
+  border-bottom: 1px solid #D8D3C9;
+}
+
+.education-period {
+  color: #A18450;
+  font-size: 12px;
+  letter-spacing: 1px;
+  padding-top: 5px;
+}
+
+.education-number {
+  color: #A18450;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.education-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 400;
+  margin: 12px 0;
+}
+
+.education-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.education-location {
+  color: #A18450;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.education-description {
+  max-width: 650px;
+  color: #6A7073;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* EDUCATION RESPONSIVE */
+
+@media (max-width: 768px) {
+  .education {
+    padding: 80px 7%;
+  }
+
+  .education-card {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 30px 0;
+  }
+
+  .education-info h3 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .education {
+    padding: 65px 6%;
+  }
+}
+
 
 /* =========================
    SKILLS
